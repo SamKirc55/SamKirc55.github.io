@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Lists and Watchlist Builder | I’ve Probably Seen It</title>
+  <meta name="description" content="Browse I’ve Probably Seen It movie lists by mood and genre, learn the genres, and build your own movie watchlist.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="images/movie-review-logo.svg" alt="I’ve Probably Seen It movie review blog logo, go to the home page" width="300" height="60">
+    </a>
+    <nav aria-label="Main menu">
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="reviews.html">Movie Reviews</a></li>
+        <li><a href="lists.html" aria-current="page">Movie Lists</a></li>
+        <li><a href="signup.html">Create Profile</a></li>
+        <li><a href="about.html">About and Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-intro split" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">Movie Lists and Your Watchlist</h1>
+        <p class="intro">Not sure what to watch? Start with one of these movie lists, then add the movies you want to see to your own watchlist.</p>
+      </div>
+      <img src="images/movie-review-theater-seats.svg" alt="Illustration of two rows of red movie theater seats facing a glowing screen" width="260" height="200">
+    </section>
+
+    <div class="list-grid">
+      <section class="card" aria-labelledby="mind-bending-heading">
+        <h2 id="mind-bending-heading">Top 5 Mind-Bending Movies</h2>
+        <ol>
+          <li>Memento (2000)</li>
+          <li>Mulholland Drive (2001)</li>
+          <li>Arrival (2016)</li>
+          <li>Inception (2010)</li>
+          <li>2001: A Space Odyssey (1968)</li>
+        </ol>
+      </section>
+
+      <section class="card" aria-labelledby="horror-heading">
+        <h2 id="horror-heading">Horror Movies for a Rainy Night</h2>
+        <ul>
+          <li>The Shining (1980)</li>
+          <li>The Thing (1982)</li>
+          <li>Get Out (2017)</li>
+          <li>Hereditary (2018)</li>
+          <li>The Babadook (2014)</li>
+        </ul>
+      </section>
+    </div>
+
+    <section aria-labelledby="genre-heading">
+      <h2 id="genre-heading">Movie Genre Guide</h2>
+      <dl class="genre-guide">
+        <dt>Arthouse</dt>
+        <dd>Movies that focus on style, mood, and ideas more than big action or easy answers.</dd>
+        <dt>Horror</dt>
+        <dd>Movies made to build fear, tension, or dread.</dd>
+        <dt>Sci-fi</dt>
+        <dd>Movies about science, technology, space, or the future, and what they mean for people.</dd>
+        <dt>Crime</dt>
+        <dd>Movies about criminals, detectives, and the people caught between them.</dd>
+        <dt>Drama</dt>
+        <dd>Movies that center on characters, relationships, and real emotions.</dd>
+      </dl>
+    </section>
+
+    <section class="form-section" aria-labelledby="watchlist-heading">
+      <h2 id="watchlist-heading">Build Your Movie Watchlist</h2>
+      <p>Add a movie title and genre, then select <strong>Add to watchlist</strong>. Fields marked required must be filled in.</p>
+
+      <form id="watchlist-form" class="checked-form" novalidate>
+        <div class="field">
+          <label for="movie-title">Movie title (required)</label>
+          <input type="text" id="movie-title" name="movie-title" required aria-describedby="movie-title-error">
+          <p class="error-message" id="movie-title-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="movie-genre">Genre (required)</label>
+          <select id="movie-genre" name="movie-genre" required aria-describedby="movie-genre-error">
+            <option value="">Choose a genre</option>
+            <option>Arthouse</option>
+            <option>Horror</option>
+            <option>Sci-fi</option>
+            <option>Crime</option>
+            <option>Drama</option>
+          </select>
+          <p class="error-message" id="movie-genre-error"></p>
+        </div>
+
+        <button type="submit" class="button">Add to watchlist</button>
+        <p class="success-message" role="status"></p>
+      </form>
+
+      <h3>My Watchlist</h3>
+      <p id="watchlist-empty">Your watchlist is empty. Add a movie above to get started.</p>
+      <ol id="watchlist"></ol>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-heading">
+      <h2 id="cta-heading">Want More Movie Picks?</h2>
+      <p>Create a free profile to get new blog posts and movie lists by email.</p>
+      <p><a class="button" href="signup.html">Create your profile</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h2 class="footer-heading">I’ve Probably Seen It</h2>
+        <p>A movie review blog about arthouse, horror, sci-fi, crime, and drama films.</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">Pages</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="reviews.html">Movie Reviews</a></li>
+          <li><a href="lists.html">Movie Lists</a></li>
+          <li><a href="signup.html">Create Profile</a></li>
+          <li><a href="about.html">About and Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Follow I’ve Probably Seen It</h2>
+        <ul class="social-links">
+          <li><a href="https://letterboxd.com/">Letterboxd</a></li>
+          <li><a href="https://www.instagram.com/">Instagram</a></li>
+          <li><a href="https://www.youtube.com/">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 I’ve Probably Seen It</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

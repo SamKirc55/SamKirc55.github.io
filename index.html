@@ -2,40 +2,117 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>I've Probably Seen It Movie Reviews</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I’ve Probably Seen It | A Movie Review Blog for Arthouse, Horror, and Sci-Fi</title>
+  <meta name="description" content="I’ve Probably Seen It is a movie review blog with honest posts of arthouse, horror, sci-fi, crime, and drama films, plus movie lists and a watchlist builder.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h1>I've Probably Seen It</h1>
-    <p>Honest reviews of the movies I watch</p>
-    <nav>
-      <a href="index.html">Home</a> |
-      <a href="reviews.html">Reviews</a> |
-      <a href="lists.html">My Lists</a> |
-      <a href="about.html">About and Contact</a>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="images/movie-review-logo.svg" alt="I’ve Probably Seen It movie review blog logo, go to the home page" width="300" height="60">
+    </a>
+    <nav aria-label="Main menu">
+      <ul class="menu">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="reviews.html">Movie Reviews</a></li>
+        <li><a href="lists.html">Movie Lists</a></li>
+        <li><a href="signup.html">Create Profile</a></li>
+        <li><a href="about.html">About and Contact</a></li>
+      </ul>
     </nav>
   </header>
 
-  <main>
-    <h2>Featured Review</h2>
-    <img src="https://placehold.co/200x300?text=Poster" alt="Poster for Movie Title One">
-    <h3>Movie Title One</h3>
-    <p>Rating:ex.rating  4 out of 5 stars</p>
-    <p>movie description will be here.</p>
+  <main id="main">
 
-    <h2>Latest Reviews</h2>
-    <ul>
-      <li>Movie Title Two: ex. 3 out of 5 stars</li>
-      <li>Movie Title Three: ex. 5 out of 5 stars</li>
-      <li>Movie Title Four: ex. 2 out of 5 stars</li>
-    </ul>
-    <p><a href="reviews.html">See all of my movie reviews</a></p>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-text">
+        <h1 id="page-title">A Movie Review Blog for Fans of Arthouse, Horror, and Sci-Fi</h1>
+        <p class="intro">Name a movie and I’ve probably seen it. This blog is where I write about the films that stay with me after the credits roll, with honest movie reviews, ratings, and lists to help you pick what to watch next.</p>
+        <p class="button-row">
+          <a class="button" href="reviews.html">Read the latest posts</a>
+          <a class="button button-secondary" href="signup.html">Create a free profile</a>
+        </p>
+      </div>
+      <img class="hero-image" src="images/movie-review-film-reel.svg" alt="Illustration of a gold film reel with a strip of movie film unrolling from it" width="320" height="320">
+    </section>
+
+    <section class="featured" aria-labelledby="featured-heading">
+      <p class="eyebrow">Featured post</p>
+      <h2 id="featured-heading">Movie Title One Movie Review</h2>
+      <p class="meta">Posted [Month Day, Year] &middot; Directed by Director Name &middot; Genre &middot; <strong>Rating: # out of 5</strong></p>
+      <p>[Add a 1 to 2 sentence teaser for your featured review.]</p>
+      <p><a href="reviews.html#movie-one">Read the full Movie Title One review</a></p>
+    </section>
+
+    <section aria-labelledby="latest-heading">
+      <h2 id="latest-heading">Latest Movie Review Posts</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Movie Title One (Year)</h3>
+          <p class="meta">Posted [Month Day, Year] &middot; Director Name &middot; Genre &middot; <strong>Rating: # out of 5</strong></p>
+          <p>[Add a one-sentence summary.]</p>
+          <p><a href="reviews.html#movie-one">Read the Movie Title One review</a></p>
+        </article>
+        <article class="card">
+          <h3>Movie Title Two (Year)</h3>
+          <p class="meta">Posted [Month Day, Year] &middot; Director Name &middot; Genre &middot; <strong>Rating: # out of 5</strong></p>
+          <p>[Add a one-sentence summary.]</p>
+          <p><a href="reviews.html#movie-two">Read the Movie Title Two review</a></p>
+        </article>
+        <article class="card">
+          <h3>Movie Title Three (Year)</h3>
+          <p class="meta">Posted [Month Day, Year] &middot; Director Name &middot; Genre &middot; <strong>Rating: # out of 5</strong></p>
+          <p>[Add a one-sentence summary.]</p>
+          <p><a href="reviews.html#movie-three">Read the Movie Title Three review</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="split" aria-labelledby="why-heading">
+      <div>
+        <h2 id="why-heading">What You’ll Find on This Movie Review Blog</h2>
+        <ul class="check-list">
+          <li>Short, spoiler-free movie review posts you can read in a few minutes</li>
+          <li>Clear ratings out of 5 so you can compare movies quickly</li>
+          <li>Movie lists by mood and genre for your next movie night</li>
+          <li>A free watchlist builder to keep track of what to watch</li>
+        </ul>
+        <p><a class="button" href="lists.html">Browse the movie lists</a></p>
+      </div>
+      <img src="images/movie-review-popcorn.svg" alt="Illustration of a red and white striped bucket of popcorn for movie night" width="260" height="260">
+    </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 I've Probably Seen It </p>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h2 class="footer-heading">I’ve Probably Seen It</h2>
+        <p>A movie review blog about arthouse, horror, sci-fi, crime, and drama films.</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">Pages</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="reviews.html">Movie Reviews</a></li>
+          <li><a href="lists.html">Movie Lists</a></li>
+          <li><a href="signup.html">Create Profile</a></li>
+          <li><a href="about.html">About and Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Follow I’ve Probably Seen It</h2>
+        <ul class="social-links">
+          <li><a href="https://letterboxd.com/">Letterboxd</a></li>
+          <li><a href="https://www.instagram.com/">Instagram</a></li>
+          <li><a href="https://www.youtube.com/">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 I’ve Probably Seen It</p>
   </footer>
 
 </body>

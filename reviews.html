@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Review Blog Posts and Ratings | I’ve Probably Seen It</title>
+  <meta name="description" content="Read spoiler-free movie review blog posts and ratings on I’ve Probably Seen It, with a ratings table to compare movies by year, director, genre, and score.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="images/movie-review-logo.svg" alt="I’ve Probably Seen It movie review blog logo, go to the home page" width="300" height="60">
+    </a>
+    <nav aria-label="Main menu">
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="reviews.html" aria-current="page">Movie Reviews</a></li>
+        <li><a href="lists.html">Movie Lists</a></li>
+        <li><a href="signup.html">Create Profile</a></li>
+        <li><a href="about.html">About and Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-intro split" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">Movie Review Blog Posts</h1>
+        <p class="intro">Every post on I’ve Probably Seen It is a spoiler-free movie review that ends with who should watch the movie. Use the ratings table to compare movies, or jump to any post below.</p>
+      </div>
+      <img src="images/movie-review-clapperboard.svg" alt="Illustration of a black and white movie clapperboard used to start filming a scene" width="240" height="240">
+    </section>
+
+    <section aria-labelledby="ratings-heading">
+      <h2 id="ratings-heading">Movie Ratings at a Glance</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Movie ratings from every blog post, out of 5</caption>
+          <thead>
+            <tr>
+              <th scope="col">Movie</th>
+              <th scope="col">Year</th>
+              <th scope="col">Director</th>
+              <th scope="col">Genre</th>
+              <th scope="col">Rating</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><a href="#movie-one">Movie Title One</a></th>
+              <td>Year</td>
+              <td>Director Name</td>
+              <td>Genre</td>
+              <td># out of 5</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="#movie-two">Movie Title Two</a></th>
+              <td>Year</td>
+              <td>Director Name</td>
+              <td>Genre</td>
+              <td># out of 5</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="#movie-three">Movie Title Three</a></th>
+              <td>Year</td>
+              <td>Director Name</td>
+              <td>Genre</td>
+              <td># out of 5</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="all-reviews-heading">
+      <h2 id="all-reviews-heading">All Movie Review Posts</h2>
+
+      <article class="review" id="movie-one">
+        <h3>Movie Title One (Year) Movie Review</h3>
+        <p class="meta">Posted [Month Day, Year] by Noa &middot; Directed by Director Name &middot; Genre &middot; <strong>Rating: # out of 5</strong></p>
+        <h4>What it is about</h4>
+        <p>[Add 2 to 3 sentences about the story, without spoilers.]</p>
+        <h4>What I thought</h4>
+        <p>[Add your opinion: what worked, what did not, and why.]</p>
+        <h4>Who should watch it</h4>
+        <p>[Add who would enjoy this movie.]</p>
+        <p><a href="#ratings-heading">Back to the movie ratings table</a></p>
+      </article>
+
+      <article class="review" id="movie-two">
+        <h3>Movie Title Two (Year) Movie Review</h3>
+        <p class="meta">Posted [Month Day, Year] by Noa &middot; Directed by Director Name &middot; Genre &middot; <strong>Rating: # out of 5</strong></p>
+        <h4>What it is about</h4>
+        <p>[Add 2 to 3 sentences about the story, without spoilers.]</p>
+        <h4>What I thought</h4>
+        <p>[Add your opinion: what worked, what did not, and why.]</p>
+        <h4>Who should watch it</h4>
+        <p>[Add who would enjoy this movie.]</p>
+        <p><a href="#ratings-heading">Back to the movie ratings table</a></p>
+      </article>
+
+      <article class="review" id="movie-three">
+        <h3>Movie Title Three (Year) Movie Review</h3>
+        <p class="meta">Posted [Month Day, Year] by Noa &middot; Directed by Director Name &middot; Genre &middot; <strong>Rating: # out of 5</strong></p>
+        <h4>What it is about</h4>
+        <p>[Add 2 to 3 sentences about the story, without spoilers.]</p>
+        <h4>What I thought</h4>
+        <p>[Add your opinion: what worked, what did not, and why.]</p>
+        <h4>Who should watch it</h4>
+        <p>[Add who would enjoy this movie.]</p>
+        <p><a href="#ratings-heading">Back to the movie ratings table</a></p>
+      </article>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-heading">
+      <h2 id="cta-heading">Found a Movie You Want to Watch?</h2>
+      <p>Add it to your watchlist so you do not forget it.</p>
+      <p><a class="button" href="lists.html#watchlist-heading">Build your movie watchlist</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h2 class="footer-heading">I’ve Probably Seen It</h2>
+        <p>A movie review blog about arthouse, horror, sci-fi, crime, and drama films.</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">Pages</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="reviews.html">Movie Reviews</a></li>
+          <li><a href="lists.html">Movie Lists</a></li>
+          <li><a href="signup.html">Create Profile</a></li>
+          <li><a href="about.html">About and Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Follow I’ve Probably Seen It</h2>
+        <ul class="social-links">
+          <li><a href="https://letterboxd.com/">Letterboxd</a></li>
+          <li><a href="https://www.instagram.com/">Instagram</a></li>
+          <li><a href="https://www.youtube.com/">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 I’ve Probably Seen It</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create a Profile | I’ve Probably Seen It</title>
+  <meta name="description" content="Create a free I’ve Probably Seen It profile to get new movie review posts, ratings, and movie lists for the genres you like.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="images/movie-review-logo.svg" alt="I’ve Probably Seen It movie review blog logo, go to the home page" width="300" height="60">
+    </a>
+    <nav aria-label="Main menu">
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="reviews.html">Movie Reviews</a></li>
+        <li><a href="lists.html">Movie Lists</a></li>
+        <li><a href="signup.html" aria-current="page">Create Profile</a></li>
+        <li><a href="about.html">About and Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-intro" aria-labelledby="page-title">
+      <h1 id="page-title">Create Your Movie Review Profile</h1>
+      <p class="intro">A free profile keeps your movie picks in one place. With a profile you can:</p>
+      <ul class="check-list">
+        <li>Get new movie review posts by email</li>
+        <li>See movie lists for your favorite genre first</li>
+        <li>Save your watchlist</li>
+      </ul>
+    </section>
+
+    <section class="form-section" aria-labelledby="form-heading">
+      <h2 id="form-heading">Sign Up for the I’ve Probably Seen It Movie Review Blog</h2>
+      <p>All fields are required unless marked optional.</p>
+
+      <form id="signup-form" class="checked-form" novalidate>
+        <div class="field">
+          <label for="full-name">Full name</label>
+          <input type="text" id="full-name" name="full-name" autocomplete="name" required aria-describedby="full-name-error">
+          <p class="error-message" id="full-name-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-hint email-error">
+          <p class="hint" id="email-hint">Example: name@example.com</p>
+          <p class="error-message" id="email-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" autocomplete="username" required pattern="[A-Za-z0-9]{3,20}" data-pattern-message="Username must be 3 to 20 letters or numbers, with no spaces." aria-describedby="username-hint username-error">
+          <p class="hint" id="username-hint">3 to 20 letters or numbers, no spaces</p>
+          <p class="error-message" id="username-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="favorite-genre">Favorite movie genre</label>
+          <select id="favorite-genre" name="favorite-genre" required aria-describedby="favorite-genre-error">
+            <option value="">Choose a genre</option>
+            <option>Arthouse</option>
+            <option>Horror</option>
+            <option>Sci-fi</option>
+            <option>Crime</option>
+            <option>Drama</option>
+          </select>
+          <p class="error-message" id="favorite-genre-error"></p>
+        </div>
+
+        <div class="field checkbox-field">
+          <input type="checkbox" id="newsletter" name="newsletter" checked>
+          <label for="newsletter">Email me new blog posts (optional)</label>
+        </div>
+
+        <button type="submit" class="button">Create my profile</button>
+        <p class="success-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h2 class="footer-heading">I’ve Probably Seen It</h2>
+        <p>A movie review blog about arthouse, horror, sci-fi, crime, and drama films.</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">Pages</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="reviews.html">Movie Reviews</a></li>
+          <li><a href="lists.html">Movie Lists</a></li>
+          <li><a href="signup.html">Create Profile</a></li>
+          <li><a href="about.html">About and Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Follow I’ve Probably Seen It</h2>
+        <ul class="social-links">
+          <li><a href="https://letterboxd.com/">Letterboxd</a></li>
+          <li><a href="https://www.instagram.com/">Instagram</a></li>
+          <li><a href="https://www.youtube.com/">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 I’ve Probably Seen It</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

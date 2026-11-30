@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About and Contact | I’ve Probably Seen It</title>
+  <meta name="description" content="Learn about the I’ve Probably Seen It movie review blog, how movies are rated, helpful movie websites, and how to send a question or movie suggestion.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="images/movie-review-logo.svg" alt="I’ve Probably Seen It movie review blog logo, go to the home page" width="300" height="60">
+    </a>
+    <nav aria-label="Main menu">
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="reviews.html">Movie Reviews</a></li>
+        <li><a href="lists.html">Movie Lists</a></li>
+        <li><a href="signup.html">Create Profile</a></li>
+        <li><a href="about.html" aria-current="page">About and Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-intro split" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">About the I’ve Probably Seen It Movie Review Blog</h1>
+        <p class="intro">[Introduce yourself: who you are, why you started this movie review blog, and the kinds of movies you love.]</p>
+      </div>
+      <img src="images/movie-review-popcorn.svg" alt="Illustration of a red and white striped bucket of popcorn for movie night" width="220" height="220">
+    </section>
+
+    <section aria-labelledby="rating-heading">
+      <h2 id="rating-heading">How I Rate Movies</h2>
+      <ul>
+        <li><strong>5 out of 5:</strong> [What a 5 means to you]</li>
+        <li><strong>4 out of 5:</strong> [What a 4 means to you]</li>
+        <li><strong>3 out of 5:</strong> [What a 3 means to you]</li>
+        <li><strong>2 out of 5:</strong> [What a 2 means to you]</li>
+        <li><strong>1 out of 5:</strong> [What a 1 means to you]</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="links-heading">
+      <h2 id="links-heading">Helpful Movie Websites</h2>
+      <ul>
+        <li><a href="https://www.imdb.com/">IMDb movie database</a> for cast, crew, and release dates</li>
+        <li><a href="https://letterboxd.com/">Letterboxd</a> for logging the movies you watch</li>
+        <li><a href="https://www.criterion.com/">The Criterion Collection</a> for classic and arthouse movies</li>
+        <li><a href="https://www.afi.com/">American Film Institute</a> for film history and lists</li>
+      </ul>
+    </section>
+
+    <section class="form-section" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+      <p>Have a question or a movie you want me to review? Send a message. All fields are required.</p>
+
+      <form id="contact-form" class="checked-form" novalidate>
+        <div class="field">
+          <label for="contact-name">Your name</label>
+          <input type="text" id="contact-name" name="contact-name" autocomplete="name" required aria-describedby="contact-name-error">
+          <p class="error-message" id="contact-name-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="contact-email">Your email address</label>
+          <input type="email" id="contact-email" name="contact-email" autocomplete="email" required aria-describedby="contact-email-error">
+          <p class="error-message" id="contact-email-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic" required aria-describedby="topic-error">
+            <option value="">Choose a topic</option>
+            <option>Movie review suggestion</option>
+            <option>Question about a review</option>
+            <option>Something else</option>
+          </select>
+          <p class="error-message" id="topic-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required minlength="10" aria-describedby="message-error"></textarea>
+          <p class="error-message" id="message-error"></p>
+        </div>
+
+        <button type="submit" class="button">Send message</button>
+        <p class="success-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h2 class="footer-heading">I’ve Probably Seen It</h2>
+        <p>A movie review blog about arthouse, horror, sci-fi, crime, and drama films.</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">Pages</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="reviews.html">Movie Reviews</a></li>
+          <li><a href="lists.html">Movie Lists</a></li>
+          <li><a href="signup.html">Create Profile</a></li>
+          <li><a href="about.html">About and Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Follow I’ve Probably Seen It</h2>
+        <ul class="social-links">
+          <li><a href="https://letterboxd.com/">Letterboxd</a></li>
+          <li><a href="https://www.instagram.com/">Instagram</a></li>
+          <li><a href="https://www.youtube.com/">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 I’ve Probably Seen It</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
