@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260" role="img" aria-labelledby="t">
+  <title id="t">Striped bucket of popcorn</title>
+  <g fill="#fff4d6" stroke="#e0b84a" stroke-width="3">
+    <circle cx="75" cy="85" r="26"/><circle cx="110" cy="62" r="28"/><circle cx="150" cy="60" r="28"/>
+    <circle cx="186" cy="84" r="26"/><circle cx="95" cy="98" r="24"/><circle cx="130" cy="88" r="26"/>
+    <circle cx="166" cy="98" r="24"/><circle cx="130" cy="40" r="22"/>
+  </g>
+  <path d="M60 100 L200 100 L182 245 L78 245 Z" fill="#ffffff" stroke="#1c1c1c" stroke-width="4"/>
+  <path d="M82 100 L104 100 L106 245 L92 245 Z" fill="#8b1e1e"/>
+  <path d="M120 100 L140 100 L138 245 L122 245 Z" fill="#8b1e1e"/>
+  <path d="M156 100 L178 100 L168 245 L154 245 Z" fill="#8b1e1e"/>
+  <rect x="52" y="96" width="156" height="16" rx="4" fill="#1c1c1c"/>
+</svg>
